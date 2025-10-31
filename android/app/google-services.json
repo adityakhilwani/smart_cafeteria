@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "961804527947",
+    "project_id": "daily-delights-5046e",
+    "storage_bucket": "daily-delights-5046e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:961804527947:android:e27475b0bd162eabbe60ce",
+        "android_client_info": {
+          "package_name": "com.example.smart_cafeteria"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD5vZ0oF8YwcTvGB3skWdEG06F6826DuHs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
